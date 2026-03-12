@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tacos & Quesabirrias Premium</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#000;
+color:white;
+}
+
+/* NAVBAR */
+
+nav{
+background:black;
+padding:15px 50px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-bottom:2px solid red;
+}
+
+nav h2{
+color:#ff2a2a;
+letter-spacing:2px;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+transition:0.3s;
+}
+
+nav a:hover{
+color:red;
+}
+
+/* HERO */
+
+.hero{
+height:500px;
+background:url("imagenes/tablero.jpg") center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+.hero div{
+background:rgba(0,0,0,0.7);
+padding:40px;
+border-left:6px solid red;
+}
+
+.hero h1{
+font-size:50px;
+color:#ff3a3a;
+}
+
+.hero p{
+margin-top:10px;
+}
+
+/* MENU */
+
+.menu{
+padding:80px 10%;
+text-align:center;
+}
+
+.menu h2{
+color:#ff3a3a;
+margin-bottom:50px;
+font-size:35px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:#111;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 0 15px rgba(255,0,0,0.3);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card h3{
+color:#ff4444;
+margin:15px;
+}
+
+.card p{
+padding:0 15px 20px;
+color:#ccc;
+}
+
+/* GALERIA */
+
+.galeria{
+padding:70px 10%;
+text-align:center;
+}
+
+.galeria h2{
+color:red;
+margin-bottom:40px;
+}
+
+.galeria-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.galeria img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:10px;
+transition:0.4s;
+}
+
+.galeria img:hover{
+transform:scale(1.1);
+}
+
+/* RESEÑAS */
+
+.reseñas{
+padding:80px 10%;
+background:#111;
+text-align:center;
+}
+
+.reseñas h2{
+color:red;
+margin-bottom:40px;
+}
+
+.review{
+margin-bottom:30px;
+}
+
+.review i{
+color:gold;
+}
+
+/* MAPA */
+
+.mapa{
+padding:70px 10%;
+text-align:center;
+}
+
+iframe{
+width:100%;
+height:350px;
+border:none;
+border-radius:10px;
+}
+
+/* FOOTER */
+
+footer{
+background:#8b0000;
+padding:20px;
+text-align:center;
+margin-top:40px;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25D366;
+color:white;
+font-size:32px;
+padding:16px;
+border-radius:50%;
+text-decoration:none;
+box-shadow:0 0 15px rgba(0,0,0,0.5);
+}
+
+.whatsapp:hover{
+background:#1ebe5d;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>TACOS BIRRIA</h2>
+
+<div>
+<a href="#">Inicio</a>
+<a href="#menu">Menú</a>
+<a href="#galeria">Galería</a>
+<a href="#reseñas">Reseñas</a>
+<a href="#ubicacion">Ubicación</a>
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div>
+<h1>Las Mejores Quesabirrias</h1>
+<p>Sabor auténtico mexicano</p>
+</div>
+
+</section>
+
+<!-- MENU -->
+
+<section class="menu" id="menu">
+
+<h2>Nuestro Menú</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="imagenes/taco1.1.jpg">
+<h3>Tacos de Birria</h3>
+<p>Tacos dorados con carne jugosa y consomé.</p>
+</div>
+
+<div class="card">
+<img src="imagenes/quesa1.4.jpg">
+<h3>Quesabirrias</h3>
+<p>Queso derretido con birria estilo especial.</p>
+</div>
+
+<div class="card">
+<img src="imagenes/consome.jpg">
+<h3>Consomé</h3>
+<p>Caldo especial con receta secreta.</p>
+</div>
+
+<div class="card">
+<img src="imagenes/carne1.3.jpg">
+<h3>Carne de Birria</h3>
+<p>Carne jugosa preparada lentamente.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- GALERIA -->
+
+<section class="galeria" id="galeria">
+
+<h2>Galería</h2>
+
+<div class="galeria-grid">
+
+<img src="imagenes/taco1.2.jpg">
+<img src="imagenes/quesa2.jpg">
+<img src="imagenes/comal1.5.jpg">
+<img src="imagenes/carne1.3.jpg">
+
+</div>
+
+</section>
+
+<!-- RESEÑAS -->
+
+<section class="reseñas" id="reseñas">
+
+<h2>Opiniones de Clientes</h2>
+
+<div class="review">
+<p>"Las mejores quesabirrias que he probado."</p>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+</div>
+
+<div class="review">
+<p>"Excelente servicio y sabor increíble."</p>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+</div>
+
+</section>
+
+<!-- MAPA -->
+
+<!-- MAPA -->
+
+<section class="mapa" id="ubicacion">
+
+<h2>Ubicación</h2>
+
+<iframe src="https://maps.google.com/maps?q=16.906028,-92.084194&z=17&output=embed"></iframe>
+
+<br><br>
+
+<a href="https://www.google.com/maps?q=16.906028,-92.084194" target="_blank" style="
+background:red;
+padding:12px 25px;
+color:white;
+text-decoration:none;
+border-radius:8px;
+font-size:18px;
+display:inline-block;
+">
+
+<i class="fas fa-map-marker-alt"></i> Abrir en Google Maps
+
+</a>
+
+</section>
+
+<a class="whatsapp"
+href="https://wa.me/528442745389?text=Buenas,%20me%20podria%20dar%20informacion%20sobre%20la%20disponibilidad%20de%20comidas?"
+target="_blank">
+
+<i class="fab fa-whatsapp"></i>
+
+</a>
+
+<footer>
+
+<p>Pedidos por WhatsApp: 844 274 5389</p>
+<p>© 2026 Tacos & Quesabirrias Premium</p>
+
+</footer>
+
+</body>
+</html>
